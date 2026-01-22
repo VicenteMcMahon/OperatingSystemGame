@@ -1,0 +1,31 @@
+{
+    "cSpell.words": [
+        "BITMASK",
+        "blksize",
+        "bootx",
+        "CREAT",
+        "discardable",
+        "dptr",
+        "EFIERR",
+        "fasm",
+        "fixups",
+        "idiv",
+        "imul",
+        "intn",
+        "lgdt",
+        "lidt",
+        "nlink",
+        "nsec",
+        "ovmf",
+        "PRIVL",
+        "rdev",
+        "reloc",
+        "retfq",
+        "retn",
+        "rodata",
+        "struc",
+        "tword",
+        "UINTN",
+        "WRONLY"
+    ]
+}
